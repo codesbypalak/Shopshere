@@ -1,0 +1,99 @@
+.checkout {
+  padding: 40px 10%;
+}
+
+.checkout-wrapper {
+  display: flex;
+  gap: 40px;
+}
+
+.checkout-form,
+.checkout-summary {
+  flex: 1;
+  border: 1px solid #eee;
+  padding: 25px;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.checkout-form h2,
+.checkout-summary h2 {
+  margin-bottom: 15px;
+}
+
+.checkout-form input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.payment-method {
+  margin-top: 10px;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.payment-option input {
+  width: auto;
+  margin-bottom: 0;
+}
+
+.payment-details input {
+  margin-top: 10px;
+}
+
+.summary-item,
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.summary-row.total {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.promo-box {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.promo-box input {
+  flex: 1;
+  padding: 8px;
+}
+
+.promo-box button {
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.checkout-btn {
+  width: 100%;
+  padding: 14px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.checkout-btn:hover {
+  background: #222;
+}
+
+.error {
+  color: red;
+  margin-bottom: 15px;
+  font-weight: 500;
+}

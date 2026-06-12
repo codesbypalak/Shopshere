@@ -1,0 +1,24 @@
+{
+  "cart": [
+    {
+      "id": "7f17",
+      "productID": 20,
+      "quantity": 1
+    },
+    {
+      "id": "d988",
+      "productID": 8,
+      "quantity": 1
+    }
+  ],
+  "wishlist": [
+    {
+      "id": "d621",
+      "productID": 2
+    },
+    {
+      "id": "819f",
+      "productID": 28
+    }
+  ]
+}

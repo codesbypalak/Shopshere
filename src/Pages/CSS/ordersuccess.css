@@ -1,0 +1,33 @@
+.order-success {
+  max-width: 600px;
+  margin: 60px auto;
+  text-align: center;
+  padding: 30px;
+  border-radius: 10px;
+  background: #f9f9f9;
+}
+
+.order-success h1 {
+  color: #28a745;
+}
+
+.order-box {
+  margin: 20px 0;
+  padding: 15px;
+  background: white;
+  border-radius: 8px;
+}
+
+.invoice-btn {
+  padding: 12px 20px;
+  border: none;
+  background: black;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.invoice-btn:hover {
+  background: #333;
+}
